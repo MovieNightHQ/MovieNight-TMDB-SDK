@@ -2,6 +2,13 @@
 
 All notable changes to `@movienighthq/tmdb` will be documented in this file.
 
+## [0.1.1] - 2026-12-26
+
+### Added
+- Automatic npm publishing via GitHub Actions and npm Trusted Publishing (OIDC) in `.github/workflows/publish.yml`.
+- CI workflow in `.github/workflows/ci.yml` across Node 18, 20, 22, and 24.
+- Peer and dev dependency documentation in `README.md`.
+
 ## [0.1.0] - 2026-12-26
 
 ### Added

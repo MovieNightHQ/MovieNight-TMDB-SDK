@@ -1,6 +1,6 @@
 {
   "name": "@movienighthq/tmdb",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TypeScript SDK for the TMDB API (v3 and v4) with server proxy, Next.js adapter, and TanStack Query v5 React hooks.",
   "license": "MIT",
   "repository": {
@@ -102,7 +102,7 @@
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
     "@types/react": "^19.0.10",
-    "jsdom": "^31.3.0",
+    "jsdom": "^26.1.0",
     "openapi-typescript": "^7.6.1",
     "publint": "^0.3.12",
     "react": "^19.0.0",

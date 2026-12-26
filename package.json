@@ -1,0 +1,109 @@
+{
+  "name": "@movienighthq/tmdb",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the TMDB API (v3 and v4) with server proxy, Next.js adapter, and TanStack Query v5 React hooks.",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./server": {
+      "import": {
+        "types": "./dist/server/proxy.d.ts",
+        "default": "./dist/server/proxy.js"
+      },
+      "require": {
+        "types": "./dist/server/proxy.d.cts",
+        "default": "./dist/server/proxy.cjs"
+      }
+    },
+    "./next": {
+      "import": {
+        "types": "./dist/next/index.d.ts",
+        "default": "./dist/next/index.js"
+      },
+      "require": {
+        "types": "./dist/next/index.d.cts",
+        "default": "./dist/next/index.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react/index.d.ts",
+        "default": "./dist/react/index.js"
+      },
+      "require": {
+        "types": "./dist/react/index.d.cts",
+        "default": "./dist/react/index.cjs"
+      }
+    },
+    "./react/queries": {
+      "import": {
+        "types": "./dist/react/queries.d.ts",
+        "default": "./dist/react/queries.js"
+      },
+      "require": {
+        "types": "./dist/react/queries.d.cts",
+        "default": "./dist/react/queries.cjs"
+      }
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "generate": "tsx scripts/generate-types.ts",
+    "check:coverage": "tsx scripts/check-coverage.ts"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": "^5",
+    "next": ">=13",
+    "react": "^18 || ^19"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-query": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.17.4",
+    "@tanstack/react-query": "^5.66.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.0.10",
+    "jsdom": "^31.3.0",
+    "openapi-typescript": "^7.6.1",
+    "publint": "^0.3.12",
+    "react": "^19.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}

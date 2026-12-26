@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@movienighthq/tmdb": ["./dist/index.d.ts"],
+      "@movienighthq/tmdb/server": ["./dist/server/proxy.d.ts"],
+      "@movienighthq/tmdb/next": ["./dist/next/index.d.ts"],
+      "@movienighthq/tmdb/react": ["./dist/react/index.d.ts"],
+      "@movienighthq/tmdb/react/queries": ["./dist/react/queries.d.ts"]
+    }
+  },
+  "include": ["examples"]
+}

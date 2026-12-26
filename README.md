@@ -59,7 +59,7 @@ const poster = imageUrl(movie.poster_path, "w500");
 | `@testing-library/react` | `^16.3.3` | Testing React hooks in Vitest |
 | `@types/node` | `^26.6.12` | Type definitions for build config, scripts, and Node tests |
 | `@types/react` | `^19.0.10` | React TypeScript definitions for build, typecheck, and tests |
-| `jsdom` | `^31.3.0` | DOM test environment for React hook tests |
+| `jsdom` | `^26.1.0` | DOM test environment for React hook tests |
 | `openapi-typescript` | `^7.6.1` | Generating `src/types/generated/v3.d.ts` from TMDB's OpenAPI spec |
 | `publint` | `^0.3.12` | Linting `package.json` exports and built distribution files |
 | `react` | `^19.0.0` | Building, type-checking, and testing React hooks |

@@ -2,6 +2,13 @@
 
 All notable changes to `@movienighthq/tmdb` will be documented in this file.
 
+## [0.1.2] - 2026-12-31
+
+### Changed
+- Updated `package.json` metadata (`homepage`, `bugs`, and `keywords`) pointing to the official docs portal (`https://movienight-sdk-docs.pages.dev`).
+- Expanded `README.md` with full feature overview, entry points table, 4 quick-start scenarios, `paginate()` & `TMDBError` examples, and the new `{ MN }` banner.
+- Added `public/sdk-logo.png` and updated `public/sdk-banner.jpg`.
+
 ## [0.1.1] - 2026-12-26
 
 ### Added

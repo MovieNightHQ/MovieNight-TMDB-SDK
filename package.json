@@ -1,12 +1,27 @@
 {
   "name": "@movienighthq/tmdb",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "TypeScript SDK for the TMDB API (v3 and v4) with server proxy, Next.js adapter, and TanStack Query v5 React hooks.",
   "license": "MIT",
+  "homepage": "https://movienight-sdk-docs.pages.dev",
+  "bugs": {
+    "url": "https://github.com/MovieNightHQ/MovieNight-TMDB-SDK/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MovieNightHQ/MovieNight-TMDB-SDK.git"
   },
+  "keywords": [
+    "tmdb",
+    "themoviedb",
+    "tmdb-api",
+    "typescript",
+    "sdk",
+    "react-query",
+    "tanstack-query",
+    "nextjs",
+    "movienighthq"
+  ],
   "type": "module",
   "publishConfig": {
     "access": "public"

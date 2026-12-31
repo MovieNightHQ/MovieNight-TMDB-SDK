@@ -1,4 +1,6 @@
-![@movienighthq/tmdb](public/sdk-banner.jpg)
+<p align="center">
+  <img src="public/sdk-logo.png" alt="@movienighthq/tmdb" width="180" />
+</p>
 
 # `@movienighthq/tmdb`
 
